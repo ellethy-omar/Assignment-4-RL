@@ -1,0 +1,19 @@
+{
+  "test/mean_episode_length_steps": 352.4,
+  "test/std_episode_length_steps": 52.3325902282698,
+  "test/min_episode_length_steps": 263,
+  "test/max_episode_length_steps": 500,
+  "test/median_episode_length_steps": 339.0,
+  "test/mean_return": 352.4,
+  "test/std_return": 52.3325902282698,
+  "test/goal_reached_fraction": 0.03,
+  "test/solved_by_gymnasium_threshold": false,
+  "training/total_wall_clock_seconds": 83.54099450000012,
+  "training/env_steps_taken_total": 150528,
+  "training/env_steps_per_wall_clock_second": 1801.8459188919492,
+  "training/episodes_completed": 4661,
+  "training/mean_return_all_episodes": 32.20446256168204,
+  "training/mean_return_last_10_percent_of_episodes": 75.72317596566523,
+  "training/env_steps_until_threshold": null,
+  "training/wall_clock_seconds_until_threshold": null
+}

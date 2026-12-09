@@ -1,0 +1,22 @@
+{
+  "gamma": 0.7,
+  "learning_rate": 0.0001,
+  "alpha_learning_rate": 0.0003,
+  "buffer_size": 100000,
+  "batch_size": 64,
+  "learning_starts": 5000,
+  "train_freq": 4,
+  "tau": 0.005,
+  "target_entropy_fraction": 0.89,
+  "hidden": 256,
+  "env_id": "MountainCar-v0",
+  "algorithm": "SAC",
+  "hyperparameter_source": "grid_search",
+  "total_env_steps_budget": 300000,
+  "test_episodes": 100,
+  "seed": 0,
+  "reward_threshold": -110.0,
+  "max_episode_steps": 200,
+  "goal_definition": "car reached the flag at position >= 0.5 before the 200-step time limit (episode terminated)",
+  "configuration": "MountainCar-v0 | SAC | gamma=0.7 lr=1e-4 (grid)"
+}

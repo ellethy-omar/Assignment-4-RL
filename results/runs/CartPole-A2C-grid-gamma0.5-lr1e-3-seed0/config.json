@@ -1,0 +1,21 @@
+{
+  "gamma": 0.5,
+  "learning_rate": 0.001,
+  "n_envs": 8,
+  "n_steps": 5,
+  "gae_lambda": 1.0,
+  "ent_coef": 0.01,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "hidden": 64,
+  "env_id": "CartPole-v1",
+  "algorithm": "A2C",
+  "hyperparameter_source": "grid_search",
+  "total_env_steps_budget": 150000,
+  "test_episodes": 100,
+  "seed": 0,
+  "reward_threshold": 475.0,
+  "max_episode_steps": 500,
+  "goal_definition": "pole kept upright for the whole 500-step time limit (episode truncated, not terminated)",
+  "configuration": "CartPole-v1 | A2C | gamma=0.5 lr=1e-3 (grid)"
+}

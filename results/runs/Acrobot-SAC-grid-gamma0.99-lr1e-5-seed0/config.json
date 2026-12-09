@@ -1,0 +1,22 @@
+{
+  "gamma": 0.99,
+  "learning_rate": 1e-05,
+  "alpha_learning_rate": 0.0003,
+  "buffer_size": 100000,
+  "batch_size": 64,
+  "learning_starts": 5000,
+  "train_freq": 4,
+  "tau": 0.005,
+  "target_entropy_fraction": 0.89,
+  "hidden": 256,
+  "env_id": "Acrobot-v1",
+  "algorithm": "SAC",
+  "hyperparameter_source": "grid_search",
+  "total_env_steps_budget": 150000,
+  "test_episodes": 100,
+  "seed": 0,
+  "reward_threshold": -100.0,
+  "max_episode_steps": 500,
+  "goal_definition": "tip swung above the bar before the 500-step time limit (episode terminated)",
+  "configuration": "Acrobot-v1 | SAC | gamma=0.99 lr=1e-5 (grid)"
+}

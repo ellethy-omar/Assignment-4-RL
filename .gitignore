@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+wandb/
+results/pilot/
+results/logs/
+results/runs/*/final.pt
+videos/frames/
+kaggle_upload/
+results/pilot_*.log
+results/run_experiments.log
+results/diagnostics/*/final.pt
